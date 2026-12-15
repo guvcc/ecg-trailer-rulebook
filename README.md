@@ -21,4 +21,10 @@ Firstly **ECG** stands for:
 * Should include ECG Trailer, Extended Trailer, Extended Cinematic Gameplay Trailer, Extended Gameplay Trailer in the title of the Trailer
 * Must not have AI assets neither AI music neither AI voice acting and can't be completely made by AI the code of the game can include AI in small portions
 
-Breaking this rules will make your trailer not be classified as an **ECG** Trailer and will break the MIT lisence resulting in a DMCA claim
+**ECG Classification and Compliance**
+
+Failure to comply with any mandatory ECG rule will result in the trailer not being classified as an ECG Trailer.
+
+ECG classification is independent of the MIT License. Violating ECG requirements does not, by itself, constitute a violation of the MIT License or grounds for a DMCA copyright claim.
+
+Copyright infringement, unauthorized use of copyrighted material, or violations of applicable software licenses may be addressed separately under the relevant laws and licensing terms.
