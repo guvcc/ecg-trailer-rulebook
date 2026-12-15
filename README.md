@@ -14,7 +14,7 @@ Firstly **ECG** stands for:
 > The  only exception to this rule being cut content.
 * * Must include at least 5 minutes of cinematic shots from the gameplay , cutscenes, random occurences
 * * Must follow this order of events:
-* *  - First 5-10+ minutes: Cinematic shots of cutscenes; modified perspections;
+* *  - First 5-10+ minutes: Cinematic shots of cutscenes; modified perspective;
 *  * - Half point of the trailer: Gameplay trough the player's persepective;
 *  * - Last minutes: Random occurences around the game;
 * Should show credit to guvcx, guvcc, guv in description or  comments
